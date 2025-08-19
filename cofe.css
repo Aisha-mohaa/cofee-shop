@@ -1,0 +1,101 @@
+* {
+    margin: 0px;
+    padding: 0px
+
+    
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px  100px;
+    align-items: center;
+}
+
+.header ul {
+    gap: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 22px;
+    list-style: none;
+
+
+
+}
+
+
+.btnOrder {
+   background-color: chocolate; 
+   padding: 10px 30px;
+   border: none;
+   color: white;
+   font-size: 21px;
+   border-radius: 4px;
+}
+.btn-Order {
+    background-color: white;
+    padding: 10px 30px;
+    border: 2px solid chocolate;
+    color: black;
+    font-size: 21px;
+    border-radius: 4px;
+}
+.header span {
+    color: chocolate;
+}
+.hero img{
+    width: 600px;
+    text-align: center;
+    padding-top: 20px;
+
+    
+
+}
+.hero{
+    text-align: center;
+}
+.hero h1 {
+    font-size: 60px;
+    margin-top: 30px;
+
+}
+.hero h2 {
+    margin-left:-480px;
+    font-size: 30px;
+}
+.date {
+    margin-left: -990px;
+    margin-bottom: 50px;
+    
+}
+.blog img {
+    width: 200px;
+
+}
+.blog {
+    display: flex;
+    gap: 30px;
+    margin: 20px 100px;
+    font-size: 12px;
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    padding: 10px;
+
+}
+.footer {
+    background-color: black;
+    color: white;
+    padding: 50px;
+    text-align: center;
+    
+}
+.footer p {
+    border-bottom: 2px solid white;
+    padding: 10px;
+}
+.load {
+    background-color: white;
+    color: chocolate;
+    text-align: center;
+    padding: 10px 30px;
+   border-color: chocolate;
+}
